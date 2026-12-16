@@ -1,0 +1,17 @@
+body{
+    margin: auto;
+}
+.box{
+    height:100px;
+    width: 100px;
+    border: 10px solid;
+    font-size:5em ;
+}
+#box1{
+    background-color:red;
+    margin: auto;
+}
+#box2{
+    background-color:rgb(102, 36, 202);
+    margin-top: 20px;
+}
