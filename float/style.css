@@ -1,0 +1,12 @@
+body{
+    border: 5px solid;
+    display: flow-root;
+}
+#pikachu{
+    float: left;
+    margin-left:20px;
+}
+#namef{
+    float: right;
+    margin-right : 10px;
+}
