@@ -1,0 +1,9 @@
+.box{
+    height: 100px;
+    width: auto;
+    text-align: center;
+    border: 2px solid;
+    float: left;
+    padding: 50px;
+    max-width: 25%;
+}
