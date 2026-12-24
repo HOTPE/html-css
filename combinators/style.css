@@ -1,0 +1,6 @@
+#container{
+    bordor: 2px solid;
+}
+#container > p{
+    background-color: rgb(117, 29, 29);
+}
