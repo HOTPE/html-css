@@ -1,0 +1,26 @@
+h1::first-letter{
+    color:aqua;
+    font-size: 1.2em;
+    font-style:italic;
+}
+p::first-line{
+    color:blue;
+}
+p::selection{
+    color:aliceblue;
+    background-color: bisque;
+}
+#fruit li::marker{
+    content: "✔️";
+    font-size:1.2em;
+}
+#Apple::after{
+    content:"🍎";
+}
+#Orange::after{
+    content:"🍊";
+}
+#Banana::after{
+    content:"🍌";
+}
+
